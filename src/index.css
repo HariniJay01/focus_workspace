@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  /* BACKGROUND */
+  .app {
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+  }
+  
+  /* HEADER */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .header-box {
+    flex: 1;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+  }
+  
+  /* GRID */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+  }
+  
+  /* CARD */
+  .card {
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  }
+  
+  /* BUTTON */
+  button {
+    margin: 5px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background: #334155;
+    color: white;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #475569;
+  }
+  
+  /* INPUT */
+  input, select {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+    background: #303e55;
+    color: white;
+  }
+  
+  /* LIST */
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* ALERT */
+  .alert {
+    background: #22c55e;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 8px;
+  }
+  
+  /* SMALL TEXT */
+  .small {
+    font-size: 12px;
+    opacity: 0.7;
+  }
+  /* 🌃 CITY THEME */
+.city {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+  }
+  
+  /* 🌧 RAIN THEME */
+  .rain {
+    background: linear-gradient(135deg, #1e3a8a, #0f172a);
+  }
+  
+  /* Optional: nicer effect */
+  .app {
+    transition: background 0.5s ease;
+  }
+  li span {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+  /* HISTORY LIST */
+.history {
+    margin-top: 10px;
+  }
+  
+  .history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+  }
